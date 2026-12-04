@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ShiYi",
+    "description": "Memory-library builder. Creates and maintains the memory library inside the session workspace (no hard-coded drive). Three jobs: live notes (session events -> one chronological timeline per day), 2/3 auto-compaction (distill recall before, inject constraint + recall after), and a configurable daily distillation prompt (default 00:00).",
+    "detail": "docs/DETAIL.md"
+  }
+}

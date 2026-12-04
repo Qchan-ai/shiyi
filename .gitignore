@@ -1,0 +1,6 @@
+# 运行时产物，不进 git
+node_modules/
+*.log
+logs/
+.DS_Store
+Thumbs.db
